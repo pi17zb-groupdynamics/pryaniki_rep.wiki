@@ -6,7 +6,7 @@
 <p>3. Решето Эратосфена
 <p>
 <h2>Окно программы</h2>
-<img src="https://raw.githubusercontent.com/pi17zb-groupdynamics/pryaniki_rep/master/AdditionalMaterial/PrimeNumbers_main_window.JPG" width="652" height="486" align="left"/>
+<img src="https://raw.githubusercontent.com/pi17zb-groupdynamics/pryaniki_rep/master/AdditionalMaterial/PrimeNumbers_main_window.PNG" width="652" height="486" align="left"/>
 
 <br> <h3><b>1</b>
 <br>
