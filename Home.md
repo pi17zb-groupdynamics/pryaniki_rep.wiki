@@ -8,19 +8,21 @@
 <h2>Окно программы</h2>
 <img src="https://raw.githubusercontent.com/pi17zb-groupdynamics/pryaniki_rep/master/AdditionalMaterial/PrimeNumbers_main_window.JPG" width="652" height="486" align="left"/>
 
-<br><br><br> <h3><b>1</b>
-
+<br> <h3><b>1</b>
+<br>
 ***
-<br> <h3><b>2</b>
+<br><h3><b>2</b>
 <br><br>
 ***
 <h3><b>3</b>
 
-***
-<br> 
+*** 
 <h3><b>4</b>
-<br><br>
+<br>
+<br>
+
 ***
+<br><br>
 1. Поле для ввода чисел
 2. Выбор метода обработки числа 
 3. Кнопка подтвердить обработку
